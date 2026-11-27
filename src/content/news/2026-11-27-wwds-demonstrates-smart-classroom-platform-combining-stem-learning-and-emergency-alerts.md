@@ -27,6 +27,8 @@ WWDS is also developing an AI-assisted knowledge base designed to help customers
 
 Following the successful Mindanao proof of concept, WWDS and its partners plan to explore opportunities for broader classroom adoption in the Philippines, along with potential applications in other regions, including British Columbia.
 
+![WWDS one-page press release graphic about smart classrooms for learning and safety](/images/news/2026-11-27-wwds-demonstrates-smart-classroom-platform-combining-stem-learning-and-emergency-alerts.f0eb221c38bae8b7cb77e35fb8cd8f928389a99cf932023209c6a4c56b36a030.png)
+
 ## About Worldwide Digital Signage Inc.
 
 Worldwide Digital Signage Inc. provides digital-signage support, training and management solutions. The company is the master distributor of S.A.M. — Sign Administration & Management.
