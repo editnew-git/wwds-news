@@ -38,6 +38,8 @@ Worldwide Digital Signage Inc.
 [+1 725 226 2246](tel:+17252262246)  
 [wwds.co](https://wwds.co)
 
+[Pressly video](https://www.youtube.com/watch?v=ISyOB44bgM0)
+
 ## About WWDS
 
 Worldwide Digital Signage Inc. (WWDS) is a leading provider of digital signage solutions for retail, transportation, and public venues. Our displays deliver real-time, high-impact communications where they matter most.
