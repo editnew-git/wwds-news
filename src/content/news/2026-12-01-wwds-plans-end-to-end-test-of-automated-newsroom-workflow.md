@@ -7,6 +7,8 @@ tags: ["WWDS", "company news", "automated publishing", "newsroom workflow", "dig
 draft: false
 ---
 
+Hello Cesar
+
 WWDS is preparing an end-to-end test of a workflow intended to communicate information through its newsroom in near real time with no human intervention during the process.
 
 The speaker described the test as a “hello world moment” for the project. The initial destination is planned to be the Worldwide Digital Signage newsroom, which is shown on screen during the presentation.
