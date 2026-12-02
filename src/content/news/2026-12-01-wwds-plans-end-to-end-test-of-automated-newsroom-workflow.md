@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-wwds-plans-end-to-end-test-of-automated-newsroom-workflow"
 image: "/images/news/2026-12-01-wwds-plans-end-to-end-test-of-automated-newsroom-workflow.png"
 tags: ["WWDS", "company news", "automated publishing", "newsroom workflow", "digital signage"]
-draft: false
+draft: true
 ---
 
 Hello Cesar
