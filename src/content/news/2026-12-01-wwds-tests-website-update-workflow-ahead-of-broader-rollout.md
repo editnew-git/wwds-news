@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-wwds-tests-website-update-workflow-ahead-of-broader-rollout"
 image: "/images/news/2026-12-01-wwds-tests-website-update-workflow-ahead-of-broader-rollout.png"
 tags: ["WWDS", "company news", "website workflow testing", "domain management"]
-draft: false
+draft: true
 ---
 
 WWDS is testing a website and domain update workflow with a small group before considering a broader public release.
