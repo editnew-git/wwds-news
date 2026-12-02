@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-wwds-tests-automated-video-publishing-workflow"
 image: "/images/news/2026-12-01-wwds-tests-automated-video-publishing-workflow.png"
 tags: ["WWDS", "automated publishing workflow", "YouTube publishing", "media update"]
-draft: false
+draft: true
 ---
 
 WWDS is testing an automated workflow designed to publish YouTube videos and distribute related content to Worldwide Digital Sign News.
