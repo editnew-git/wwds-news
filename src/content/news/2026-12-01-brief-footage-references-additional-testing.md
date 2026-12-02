@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-brief-footage-references-additional-testing"
 image: "/images/news/2026-12-01-brief-footage-references-additional-testing.png"
 tags: ["WWDS", "digital signage", "testing"]
-draft: false
+draft: true
 ---
 
 A short video fragment references “another testing” without identifying its purpose, scope, participants, or timing. The visible footage shows a Worldwide Digital Signage webpage describing global support for digital signage professionals. No completed test, customer impact, availability change, or result is confirmed by the supplied material.
