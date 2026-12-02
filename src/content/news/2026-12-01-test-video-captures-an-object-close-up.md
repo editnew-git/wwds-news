@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-test-video-captures-an-object-close-up"
 image: "/images/news/2026-12-01-test-video-captures-an-object-close-up.png"
 tags: ["WWDS", "test video", "media update"]
-draft: false
+draft: true
 ---
 
 A brief test video shows a glossy, dark oval object resting on a wooden surface. The only audible phrase, “test video for,” ends before its purpose is explained. No company announcement, product identification, availability information, or customer impact can be confirmed from the supplied material.
