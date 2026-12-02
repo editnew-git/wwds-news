@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-another-pressly-test-is-recorded"
 image: "/images/news/2026-12-01-another-pressly-test-is-recorded.png"
 tags: ["WWDS", "pressly test", "company update"]
-draft: false
+draft: true
 ---
 
 WWDS recorded a brief reference to another test for “pressly.” The available material does not identify what pressly is, define the test’s purpose, or confirm a result. The footage shows a computer workstation followed by views of a room equipped with desks, monitors, chairs, and overhead lighting.
