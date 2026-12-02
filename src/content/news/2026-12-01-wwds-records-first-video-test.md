@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-wwds-records-first-video-test"
 image: "/images/news/2026-12-01-wwds-records-first-video-test.png"
 tags: ["WWDS", "video test", "Google Drive", "digital signage"]
-draft: false
+draft: true
 ---
 
 WWDS has recorded an initial video test intended for Google Drive and associated with “the worldwide digital signage.” The brief recording was made while the narrator was traveling into town and approaching the top of an unspecified location. Marina views, moored boats, waterfront buildings, and a hillside are visible. No upload completion, test results, product availability, or customer changes were confirmed.
