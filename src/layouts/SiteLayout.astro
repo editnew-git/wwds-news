@@ -1,4 +1,5 @@
 ---
+import { sectionLabel } from '../lib/section.mjs';
 interface Props {
   title: string;
   description?: string;
@@ -26,7 +27,7 @@ const { title, description = 'News and announcements from Worldwide Digital Sign
         <span>WWDS</span><small>Worldwide Digital Signage</small>
       </a>
       <nav aria-label="Primary navigation">
-        <a href="/news/">News</a>
+        <a href="/news/">{sectionLabel}</a>
         <a href="https://wwds.co/" target="_blank" rel="noreferrer">wwds.co <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
