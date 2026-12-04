@@ -14,6 +14,7 @@ test('a fixture production build renders a full cover and the timestamped player
   const directory = await mkdtemp(join(tmpdir(), 'pressly-news-build-'));
   try {
     for (const entry of ['src', 'public', 'package.json']) await cp(join(root, entry), join(directory, entry), { recursive: true });
+    await writeFile(join(directory, 'site.config.json'), JSON.stringify({sectionLabel:'Field Notes'}));
     await cp(join(root, 'astro.config.mjs'), join(directory, 'site.config.mjs'));
     await writeFile(join(directory, 'astro.config.mjs'), "import base from './site.config.mjs';\nexport default { ...base, root: " + JSON.stringify(directory) + ", outDir: " + JSON.stringify(join(directory, 'dist')) + ", cacheDir: " + JSON.stringify(join(directory, '.test-astro-cache')) + ", vite: { ...base.vite, cacheDir: " + JSON.stringify(join(directory, '.test-vite-cache')) + " } };\n");
     await mkdir(join(directory, 'node_modules'));
@@ -30,6 +31,7 @@ test('a fixture production build renders a full cover and the timestamped player
       env: { ...process.env, ASTRO_TELEMETRY_DISABLED: '1' },
     });
     const article = await readFile(join(directory, 'dist/news/video-fixture/index.html'), 'utf8');
+    assert.match(article, /href="\/news\/">Field Notes<\/a>/);
     assert.match(article, /youtube-nocookie\.com\/embed\/aB0_-Cd1234\?start=90/);
     assert.match(article, /<figcaption>Demonstration<\/figcaption>/);
     assert.doesNotMatch(article, /<a[^>]+href="https:\/\/www\.youtube\.com/);

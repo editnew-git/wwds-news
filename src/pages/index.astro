@@ -1,4 +1,5 @@
 ---
+import { sectionText } from '../lib/section.mjs';
 import { getCollection } from 'astro:content';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { getPublicAsset } from '../lib/publicAsset';
@@ -9,9 +10,9 @@ const latest = posts[0];
 const latestImage = getPublicAsset(latest?.data.image);
 ---
 
-<SiteLayout title="WWDS — Newsroom">
+<SiteLayout title={`WWDS — ${sectionText('Newsroom')}`}>
   <section class="news-hero">
-    <p class="eyebrow">WWDS / Newsroom</p>
+    <p class="eyebrow">WWDS / {sectionText('Newsroom')}</p>
     <h1 class="display">Signals<br />that matter.</h1>
     <div class="hero-foot meta">
       <span>Worldwide Digital Signage</span>
@@ -20,7 +21,7 @@ const latestImage = getPublicAsset(latest?.data.image);
   </section>
 
   {latest && (
-    <section class="release-list" aria-label="Latest news">
+    <section class="release-list" aria-label={sectionText('Latest news')}>
       <a
         class="release-card"
         href={`/news/${latest.data.slug}`}

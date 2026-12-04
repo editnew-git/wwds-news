@@ -1,4 +1,5 @@
 ---
+import { sectionText } from '../../lib/section.mjs';
 import { getCollection, render } from 'astro:content';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { getPublicAsset } from '../../lib/publicAsset';
@@ -28,5 +29,5 @@ const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', { month: '
     {articleImage && <img class="article-cover" src={articleImage} alt="" width="1280" height="720" />}
     <div class="article-body"><Content /></div>
   </article>
-  <a class="back-link" href="/news/">← Back to newsroom</a>
+  <a class="back-link" href="/news/">← {sectionText('Back to newsroom')}</a>
 </SiteLayout>
