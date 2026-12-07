@@ -11,7 +11,7 @@ The 9-1-1 Clock was demonstrated as a browser-based classroom display that combi
 
 During the remote demonstration, participants used phones to activate Evacuate, Shelter and Lockdown messages across a browser session before returning the display to its normal state. The presenter said screens can be mapped individually, in selected groups or across an entire school.
 
-The discussion also covered an expected rollout in schools in Mindanao and exploratory work with Arhum LED for India. Potential integration with Nova Star controllers, classroom displays and emerging CHLCD hardware was discussed, but no India deployment agreement or final commercial structure was announced.
+The discussion also covered an expected rollout in schools in Mindanao and exploratory work with ArhLED for India. Potential integration with Nova Star controllers, classroom displays and emerging CHLCD hardware was discussed, but no India deployment agreement or final commercial structure was announced.
 
 The public demonstration site offers limited features. According to the presenter, production deployments provide additional content-management capabilities and can run on browser-capable displays without a dedicated PC for ordinary use.
 
