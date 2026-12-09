@@ -6,7 +6,7 @@ slug: "2026-08-19-worldwide-digital-signage-begins-alpha-testing-of-emergency-no
 image: "/images/news/2026-08-19-worldwide-digital-signage-begins-alpha-testing-of-emergency-notification-clock-for-classrooms.webp"
 excerpt: "Worldwide Digital Signage has begun alpha testing an emergency notification clock designed to support timely, visible emergency communication in classrooms."
 tags: ["Emergency Communications", "Classroom Technology", "School Safety", "Product Testing"]
-draft: false
+draft: true
 ---
 
 *[Worldwide Digital Signage](https://wwds.co) has begun alpha testing an emergency notification clock designed for classroom environments.*
