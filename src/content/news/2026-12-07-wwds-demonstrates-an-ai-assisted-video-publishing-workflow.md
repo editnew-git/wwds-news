@@ -4,7 +4,7 @@ date: "2026-12-07"
 slug: "2026-12-07-wwds-demonstrates-an-ai-assisted-video-publishing-workflow"
 image: "/images/news/2026-12-07-wwds-demonstrates-an-ai-assisted-video-publishing-workflow.png"
 tags: ["WWDS", "AI-assisted publishing", "automated storytelling", "digital signage"]
-draft: false
+draft: true
 ---
 
 WWDS demonstrated an AI-assisted workflow designed to turn uploaded phone videos into coordinated website and YouTube content.
