@@ -7,7 +7,7 @@ slug: "2026-10-27-philippines-school-safety-showcase-highlights-international-po
 image: "/images/news/2026-10-27-philippines-school-safety-showcase-highlights-international-potential-for-real-time-alerts.webp"
 excerpt: "A Philippines technology showcase highlights the international potential of real-time school-alert communications and supports collaboration across Canada, the United States, Jamaica, India, and the Philippines."
 tags: ["Philippines", "school safety", "silent alerts", "digital signage", "international collaboration", "emergency communications", "Worldwide Digital Signage Inc."]
-draft: false
+draft: true
 ---
 
 **FOR IMMEDIATE RELEASE**
