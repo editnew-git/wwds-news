@@ -7,7 +7,7 @@ slug: "2026-09-04-worldwide-digital-sign-association-welcomes-matt-o-brien-as-fo
 image: "/images/news/2026-09-04-worldwide-digital-sign-association-welcomes-matt-o-brien-as-founder-director.webp"
 excerpt: "Matt O’Brien of Wholeshot Digital has agreed to join the Worldwide Digital Sign Association as Founding Director and support Canadian outreach for its freeware classroom emergency clock initiative."
 tags: ["Press Release", "Leadership", "Digital Signage"]
-draft: false
+draft: true
 ---
 
 **FOR IMMEDIATE RELEASE**
