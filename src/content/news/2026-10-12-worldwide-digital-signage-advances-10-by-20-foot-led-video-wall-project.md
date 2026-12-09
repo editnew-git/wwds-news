@@ -7,7 +7,7 @@ slug: "2026-10-12-worldwide-digital-signage-advances-10-by-20-foot-led-video-wal
 image: "/images/news/2026-10-12-worldwide-digital-signage-advances-10-by-20-foot-led-video-wall-project.webp"
 excerpt: "Worldwide Digital Signage is advancing a 10-by-20-foot LED video wall project for the Esquimalt Hockey Society, with work focused on panel calibration, content development, and coordinated screen control."
 tags: ["LED video wall", "digital signage", "Esquimalt Hockey Society", "SAM", "sports technology"]
-draft: false
+draft: true
 ---
 
 **FOR IMMEDIATE RELEASE**
