@@ -1,7 +1,7 @@
 ---
 title: "Worldwide Digital Signage Inc. Calls for Silent Emergency Alerts in British Columbia Classrooms"
 subheadline: "Public-awareness initiative seeks collaboration to improve the delivery of urgent instructions in schools."
-date: "2026-11-13"
+date: "2026-12-09"
 location: "British Columbia, Canada"
 slug: "2026-11-13-worldwide-digital-signage-inc-calls-for-silent-emergency-alerts-in-british-columbia-classrooms"
 image: "/images/news/2026-11-13-worldwide-digital-signage-inc-calls-for-silent-emergency-alerts-in-british-columbia-classrooms.png"
@@ -10,11 +10,7 @@ tags: ["Emergency Alerts", "Classroom Safety", "British Columbia", "Public Safet
 draft: false
 ---
 
-<!-- pressly-cover -->
-*AI-generated illustration; not a photograph of the reported event.*
-<!-- /pressly-cover -->
-
-**BRITISH COLUMBIA, CANADA — November 13, 2026** — [Worldwide Digital Signage](https://wwds.co) Inc. (WWDS) is launching a public-awareness and stakeholder outreach initiative focused on silent emergency-alert capabilities for classrooms across British Columbia.
+**BRITISH COLUMBIA, CANADA — December 9, 2026** — [Worldwide Digital Signage](https://wwds.co) Inc. (WWDS) is launching a public-awareness and stakeholder outreach initiative focused on silent emergency-alert capabilities for classrooms across British Columbia.
 
 The initiative is intended to help schools deliver clear, visible instructions during emergencies, including lockdowns, earthquakes and other situations in which audible announcements may be delayed, difficult to hear or inappropriate. WWDS says its technology can override connected classroom displays in under one second, allowing emergency instructions to appear directly on screens already used by teachers and students.
 
