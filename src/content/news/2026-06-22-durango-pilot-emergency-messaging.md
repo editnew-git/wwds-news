@@ -7,7 +7,7 @@ slug: "2026-06-22-durango-pilot-emergency-messaging"
 image: "/images/news/2026-06-22-durango-pilot-emergency-messaging.webp"
 excerpt: "WWDS is expanding its proposed Durango public-safety pilot with a repeatable digital messaging framework, rapid alert controls, and plans for broader cross-platform deployment."
 tags: ["public-safety", "digital-signage", "missing-person-reporting", "emergency-messaging", "mexico", "wwds"]
-draft: false
+draft: true
 ---
 
 June 22, 2026 — Durango, Mexico — [Worldwide Digital Signage](https://wwds.co) Inc. (WWDS) is advancing its proposed Durango public-safety pilot following a signed letter of intent supporting the testing of missing-person reporting and emergency messaging through digital displays.
