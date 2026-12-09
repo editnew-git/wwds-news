@@ -4,7 +4,7 @@ date: "2026-12-07"
 slug: "2026-12-07-9-1-1-clock-demonstrates-browser-based-visual-alerts-for-schools"
 image: "/images/news/2026-12-07-9-1-1-clock-demonstrates-browser-based-visual-alerts-for-schools.png"
 tags: ["WWDS", "school emergency alerts", "digital signage", "Standard Response Protocol", "browser-based signage"]
-draft: false
+draft: true
 ---
 
 The 9-1-1 Clock was demonstrated as a browser-based classroom display that combines an everyday clock with silent visual emergency messages based on the I Love You Guys Foundation’s Standard Response Protocol.
