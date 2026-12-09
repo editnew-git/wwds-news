@@ -4,7 +4,7 @@ date: "2026-12-02"
 slug: "2026-12-02-captains-asked-to-watch-for-more-information"
 image: "/images/news/2026-12-02-captains-asked-to-watch-for-more-information.png"
 tags: ["WWDS", "media update", "captains", "marina"]
-draft: false
+draft: true
 ---
 
 WWDS shares a brief media update addressing captains. The speaker asks the group to stay tuned for more information, though no timing, delivery channel, or further details are provided. Accompanying footage shows boats on calm water under a layered, cloudy sky.
