@@ -7,7 +7,7 @@ slug: "2026-11-18-philippine-school-safety-collaboration-advances-silent-alerts-
 image: "/images/news/2026-11-18-philippine-school-safety-collaboration-advances-silent-alerts-and-digital-learning-tools.png"
 excerpt: "Worldwide Digital Signage and Philippine technology collaborators are advancing classroom tools that combine silent emergency alerts with gamified learning experiences."
 tags: ["Philippines", "school safety", "silent alerts", "emergency communications", "digital learning", "digital signage"]
-draft: false
+draft: true
 ---
 
 <!-- pressly-cover -->
