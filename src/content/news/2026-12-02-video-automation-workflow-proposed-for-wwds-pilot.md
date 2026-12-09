@@ -4,7 +4,7 @@ date: "2026-12-02"
 slug: "2026-12-02-video-automation-workflow-proposed-for-wwds-pilot"
 image: "/images/news/2026-12-02-video-automation-workflow-proposed-for-wwds-pilot.png"
 tags: ["WWDS", "company news", "AI video automation", "digital signage"]
-draft: false
+draft: true
 ---
 
 Jeremiah has proposed testing an AI-powered video production workflow through the Worldwide digital sign association. The demonstrated system accepts recordings from a phone or Zoom and automates page and title creation, written content, video editing and YouTube publishing.
