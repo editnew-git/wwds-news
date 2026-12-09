@@ -4,7 +4,7 @@ date: "2026-12-02"
 slug: "2026-12-02-dock-demonstration-highlights-safe-line-handling-in-strong-currents"
 image: "/images/news/2026-12-02-dock-demonstration-highlights-safe-line-handling-in-strong-currents.png"
 tags: ["WWDS", "boat safety", "dock-line handling", "current awareness"]
-draft: false
+draft: true
 ---
 
 A practical dockside demonstration highlights the importance of keeping a boat secured until its engine is running and the captain is ready to depart.
