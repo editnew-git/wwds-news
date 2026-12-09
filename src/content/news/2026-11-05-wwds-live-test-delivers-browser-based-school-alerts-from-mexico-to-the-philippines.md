@@ -6,7 +6,7 @@ slug: "2026-11-05-wwds-live-test-delivers-browser-based-school-alerts-from-mexic
 image: "/images/news/2026-11-05-wwds-live-test-delivers-browser-based-school-alerts-from-mexico-to-the-philippines.webp"
 excerpt: "A WWDS live test delivered and cleared browser-based school alerts on a display in the Philippines using remote controls operated from Mexico."
 tags: ["school safety", "emergency alerts", "digital signage", "Philippines", "Mexico", "browser-based technology"]
-draft: false
+draft: true
 ---
 
 **FOR IMMEDIATE RELEASE**
