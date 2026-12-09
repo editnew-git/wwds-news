@@ -7,7 +7,7 @@ slug: "2026-09-04-worldwide-digital-sign-association-builds-free-global-network-
 image: "/images/news/2026-09-04-worldwide-digital-sign-association-builds-free-global-network-for-digital-signage-professionals.webp"
 excerpt: "The Worldwide Digital Sign Association is building a free, independent network connecting digital signage professionals through education, collaboration, referrals, project showcases, and coordinated support."
 tags: ["digital signage", "Worldwide Digital Sign Association", "digital signage industry", "industry association", "professional networking", "Level 2 support", "physical security", "school safety", "emergency notification"]
-draft: false
+draft: true
 ---
 
 The Worldwide Digital Sign Association ([WWDS](https://wwds.co)) is being developed as a free, independent industry organization bringing digital signage professionals together through education, collaboration, networking, project sharing, referrals, and practical technical support.
