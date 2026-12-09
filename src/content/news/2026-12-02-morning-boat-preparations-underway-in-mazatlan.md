@@ -4,7 +4,7 @@ date: "2026-12-02"
 slug: "2026-12-02-morning-boat-preparations-underway-in-mazatlan"
 image: "/images/news/2026-12-02-morning-boat-preparations-underway-in-mazatlan.png"
 tags: ["WWDS", "Mazatlán boating", "boat preparation", "fishing trip"]
-draft: false
+draft: true
 ---
 
 **MAZATLÁN —** Morning preparations are underway for a planned fishing outing, with Jess shown cleaning the vessel’s deck before passengers come aboard.
