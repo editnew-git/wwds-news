@@ -4,7 +4,7 @@ date: "2026-12-01"
 slug: "2026-12-01-new-posting-technology-demonstrated-live"
 image: "/images/news/2026-12-01-new-posting-technology-demonstrated-live.png"
 tags: ["WWDS", "technology demonstration", "content publishing"]
-draft: false
+draft: true
 ---
 
 WWDS shares a live demonstration of newly built technology designed to reference people, thank them and prepare a post. During the informal presentation, the speaker identifies Sabrina and Jeff while the group heads back to a boat. The exchange confirms that the build was completed, while the product name, availability and whether the demonstrated post was ultimately published remain unspecified.
