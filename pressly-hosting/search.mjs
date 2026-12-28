@@ -1,11 +1,12 @@
 import {readFile,writeFile,readdir,stat} from 'node:fs/promises';
 import {join} from 'node:path';
+import {optimizeImages} from './images.mjs';
 import {parse} from 'parse5';
 import yaml from 'js-yaml';
 import {compact,escape,excerpt,inspectHtml,noindex,permitted,robotsFile,robotsRules} from './metadata.mjs';
 
 const read=async path=>readFile(path,'utf8').catch(e=>{if(e.code!=='ENOENT')throw e;return '';});
-const {origin,routePrefix,companyName}=JSON.parse(await read('pressly-hosting/search.json'));
+const {origin,routePrefix,companyName,images}=JSON.parse(await read('pressly-hosting/search.json'));
 const site=JSON.parse(await read('site.config.json')||'{}');
 if(site.siteUrl&&new URL(site.siteUrl).origin!==origin||site.routePrefix&&site.routePrefix!==routePrefix)throw Error('SITE_BINDING_CHANGED');
 const siteName=site.siteName||companyName;
@@ -91,7 +92,8 @@ async function optimize(file,path){
   if(rss&&!page.feed)added+='<link rel="alternate" type="application/rss+xml" href="'+origin+'/rss.xml">';
   added+=structured(page,story,href,title,description,image);
   // Patch head spans only. Astro island attributes, scripts, CSS and editorial bytes stay intact.
-  let out=html.slice(0,insert)+added+html.slice(insert);
+  const optimized=await optimizeImages(html,page.images,images);
+  let out=optimized.slice(0,insert)+added+optimized.slice(insert);
   for(const span of page.spans.reverse())if(Object.hasOwn(values,span.key)&&span.end<=insert)out=out.slice(0,span.start)+out.slice(span.end);
   if(out!==html)await writeFile(file,out);
 }

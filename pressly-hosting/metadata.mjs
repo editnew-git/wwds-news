@@ -86,7 +86,7 @@ export function inspectHtml(html,parse,locations=false){
     if(tag==='link'&&a.rel?.toLowerCase().split(/\s+/).includes('canonical'))field('canonical',a.href,n);
     if(tag==='link'&&a.type==='application/rss+xml')feed=true;
     if(tag==='a'&&a.href)links.push(a.href);
-    if(tag==='img')images.push({src:a.src,alt:a.alt,sized:!!(a.width&&a.height)});
+    if(tag==='img')images.push({src:a.src,srcset:a.srcset,alt:a.alt,sized:Number(a.width)>0&&Number(a.height)>0,insert:n.sourceCodeLocation?.startTag?.startOffset+4,partial:!!(a.width||a.height),picture:n.parentNode?.tagName==='picture'});
     if(/^h[1-6]$/.test(tag))headings.push({level:Number(tag[1]),text:compact(content(n))});
     if(tag==='p'&&paragraphs.length<8)paragraphs.push(compact(content(n)));
     if(tag==='script'&&a.type?.toLowerCase()==='application/ld+json'){
